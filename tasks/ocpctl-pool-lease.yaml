@@ -45,7 +45,7 @@ spec:
 
   steps:
     - name: lease-cluster
-      image: registry.access.redhat.com/ubi9/ubi@sha256:e79f79172a6779775e1733cb4f49cd5ef03a0703c68ec46c717f93b9ac4a5e71
+      image: registry.access.redhat.com/ubi9/ubi@sha256:22e90e7a665159eb25f5a58fd77d44422561a7978e737429d7ba979e14b00450
       env:
         - name: OCPCTL_API_KEY
           valueFrom:
